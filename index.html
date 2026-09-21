@@ -5,139 +5,65 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Riley Merry | Electrical Engineering Portfolio</title>
   <link rel="stylesheet" href="style.css" />
+  <noscript><style>.fade-section { opacity: 1; transform: none; }</style></noscript>
 </head>
-
 <body>
-  <header class="navbar">
-    <div class="logo">Riley Merry</div>
+<header class="navbar">
+  <div class="logo">Riley Merry</div>
 
-    <nav>
-      <a href="index.html">Home</a>
+  <nav>
+    <a href="index.html">Home</a>
 
-      <div class="dropdown">
-        <button class="dropbtn">Projects</button>
-        <div class="dropdown-content">
-          <a href="robot.html">UGV Drone</a>
-        </div>
+    <div class="dropdown">
+      <button class="dropbtn">Projects</button>
+      <div class="dropdown-content">
+        <a href="robot.html">UGV Drone</a>
+        <a href="recovery.html">Fixed-Wing Recovery System</a>
       </div>
+    </div>
 
-      <a href="#about">About Me</a>
-      <a href="https://www.linkedin.com/in/riley-merry-528953252" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    </nav>
-  </header>
+    <a href="index.html#about">About Me</a>
 
-  <main>
-    <section class="hero fade-section">
-      <div class="hero-content">
-        <span class="eyebrow">Electrical Engineering • Embedded Systems • Defense Tech</span>
+    <a href="https://www.linkedin.com/in/riley-merry-528953252"
+       target="_blank"
+       rel="noopener noreferrer">
+       LinkedIn
+    </a>
+  </nav>
+</header>
+<main>
+<section class="hero fade-section"><div class="hero-content">
+<span class="eyebrow">Electrical Engineering • Embedded Systems • Defense Tech</span>
+<h1>Building systems where hardware, software, and mission meet.</h1>
+<p>I am an Electrical Engineering student and Software Engineering Intern focused on embedded systems, robotics, communication systems, and real-world engineering design. I build projects that show how code, electronics, networking, and mechanical design come together into working systems.</p>
+<div class="hero-buttons"><a href="#projects" class="btn primary">View Projects →</a><a href="#about" class="btn secondary">About Me</a></div>
+</div></section>
+<section  class="section dark-section fade-section"><div class="section-inner"><h2>My Engineering Vision</h2><p>I want my work to sit at the intersection of electrical engineering, software, communication systems, and human-centered design. I am not only interested in making systems work; I want to understand why they work, how they fail, and how they can be improved for the people using them.</p>
+<p>My long term goal is to contribute to advanced defense, robotics, communication, and embedded systems that help solve real operational problems. I believe engineering should be practical, creative, and explainable.</p></div></section>
+<section id="projects" class="section panel-section fade-section"><div class="section-inner"><h2>Featured Projects</h2><div class="project-card"><h3>UGV Drone</h3>
+<p>A Raspberry Pi based unmanned ground vehicle designed around embedded control, Linux system programming, browser-based operation, TCP/IP communication, CAD design, and modular C++ architecture.</p>
+<div class="tags"><span>C++</span><span>Raspberry Pi</span><span>Linux</span><span>GPIO</span><span>Networking</span><span>CAD</span></div>
+<a href="robot.html" class="btn primary">View Project →</a></div>
+<div class="project-card"><h3>Fixed-Wing Recovery System</h3>
+<p>My first professional mechanical system, designed in one month and built using components sourced from McMaster-Carr. I used SolidWorks to model custom parts, assemble the concept digitally, and evaluate the mechanism’s motion and closing-force requirements before construction.</p>
+<div class="tags"><span>SolidWorks</span><span>Mechanical Design</span><span>Assembly Modeling</span><span>Hands-On Build</span></div>
+<a href="recovery.html" class="btn primary">View Project →</a></div></div></section>
+<section id="about" class="section dark-section fade-section"><div class="section-inner"><h2>About Me</h2><p>I am an Electrical Engineering student at the University of San Diego and a Software Engineering Intern at NIWC Pacific. My background includes C/C++ development, embedded Linux, system integration, defense communication systems, and hands-on hardware/software projects.</p>
+<p>I am passionate about teaching others how hardware and software interact. Whether I am working with microcontrollers, Raspberry Pi systems, C++ programs, or communication protocols, I enjoy breaking complex systems down into something understandable and useful.</p>
+<a href="https://www.linkedin.com/in/riley-merry-528953252" target="_blank" rel="noopener noreferrer" class="btn secondary">Connect on LinkedIn</a></div></section>
 
-        <h1>Building systems where hardware, software, and mission meet.</h1>
-
-        <p>
-          As an Electrical Engineering student and Software Engineering Intern
-          focused on embedded systems, robotics, communication systems, and
-          real world engineering design. I build projects that show how code,
-          electronics, networking, and mechanical design come together into
-          working systems.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="robot.html" class="btn primary">View UGV Drone →</a>
-          <a href="#about" class="btn secondary">About Me</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section dark-section fade-section">
-      <div class="section-inner">
-        <h2>My Engineering Vision</h2>
-
-        <p>
-          I want my work to sit at the intersection of electrical engineering,
-          software, communication systems, and human-centered design. I am not
-          only interested in making systems work; I want to understand why they
-          work, how they fail, and how they can be improved for the people using
-          them.
-        </p>
-
-        <p>
-          My long term goal is to contribute to advanced defense, robotics,
-          communication, and embedded systems that help solve real operational
-          problems. I believe engineering should be practical, creative, and
-          explainable.
-        </p>
-      </div>
-    </section>
-
-    <section class="section panel-section fade-section">
-      <div class="section-inner">
-        <h2>Featured Project</h2>
-
-        <div class="project-card">
-          <h3>UGV Drone</h3>
-
-          <p>
-            A Raspberry Pi based unmanned ground vehicle designed around embedded
-            control, Linux system programming, browser-based operation, TCP/IP
-            communication, CAD design, and modular C++ architecture.
-          </p>
-
-          <div class="tags">
-            <span>C++</span>
-            <span>Raspberry Pi</span>
-            <span>Linux</span>
-            <span>GPIO</span>
-            <span>Networking</span>
-            <span>CAD</span>
-          </div>
-
-          <a href="robot.html" class="btn primary">View Project →</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section dark-section fade-section">
-      <div class="section-inner">
-        <h2>About Me</h2>
-
-        <p>
-          I am an Electrical Engineering student at the University of San Diego
-          and a Software Engineering Intern at NIWC Pacific. My background
-          includes C/C++ development, embedded Linux, system integration,
-          defense communication systems, and hands-on hardware/software
-          projects.
-        </p>
-
-        <p>
-          I am passionate about teaching others how hardware and software
-          interact. Whether I am working with microcontrollers, Raspberry Pi
-          systems, C++ programs, or communication protocols, I enjoy breaking
-          complex systems down into something understandable and useful.
-        </p>
-
-        <a href="https://www.linkedin.com/in/riley-merry-528953252" target="_blank" rel="noopener noreferrer" class="btn secondary">
-          Connect on LinkedIn
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>© 2026 Riley Merry | Electrical Engineering Portfolio</p>
-  </footer>
-
-  <script>
-    const sections = document.querySelectorAll(".fade-section");
-
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-        }
-      });
-    }, { threshold: 0.18 });
-
-    sections.forEach(section => observer.observe(section));
-  </script>
+</main>
+<footer><p>© 2026 Riley Merry | Electrical Engineering Portfolio</p></footer>
+<script>
+const sections = document.querySelectorAll('.fade-section');
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+    });
+  }, { threshold: 0.08 });
+  sections.forEach(section => observer.observe(section));
+} else { sections.forEach(section => section.classList.add('visible')); }
+</script>
 </body>
 </html>
