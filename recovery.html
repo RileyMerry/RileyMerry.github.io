@@ -4,62 +4,40 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fixed-Wing Recovery System | Riley Merry</title>
+  <meta name="description" content="Riley Merry’s fixed-wing recovery project, from SolidWorks concept to physical assembly.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css" />
-  <noscript><style>.fade-section { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="navbar">
-  <div class="logo">Riley Merry</div>
-
-  <nav>
-    <a href="index.html">Home</a>
-
-    <div class="dropdown">
-      <button class="dropbtn">Projects</button>
-      <div class="dropdown-content">
-        <a href="robot.html">ENGR 103 Project</a>
-        <a href="recovery.html">Fixed-Wing Recovery System</a>
-      </div>
-    </div>
-
-    <a href="index.html#about">About Me</a>
-
-    <a href="https://www.linkedin.com/in/riley-merry-528953252"
-       target="_blank"
-       rel="noopener noreferrer">
-       LinkedIn
-    </a>
-  </nav>
+  <div class="wrap nav-inner">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">RM</span> Riley Merry</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#about">About</a>
+      <a href="https://www.linkedin.com/in/riley-merry-528953252">LinkedIn <span aria-hidden="true">&nbsp;↗</span></a>
+    </nav>
+  </div>
 </header>
-<main>
-<section class="hero fade-section"><div class="hero-content">
+<main id="main">
+<section class="hero"><div class="hero-content">
 <span class="eyebrow">Mechanical Design • SolidWorks • Hands-On Assembly</span>
 <h1>Fixed-Wing Recovery System</h1>
 <p>My first professional mechanical system: a complete recovery system that I designed in one month and built using components sourced from McMaster-Carr.</p>
 <div class="hero-buttons"><a href="#design" class="btn primary">Explore the Design</a><a href="#experience" class="btn secondary">Experience Gained</a></div>
 <dl class="project-facts"><div><dt>My Role</dt><dd>Full system design and build</dd></div><div><dt>Design Timeline</dt><dd>One month</dd></div><div><dt>Tools &amp; Components</dt><dd>SolidWorks · McMaster-Carr</dd></div></dl>
 </div></section>
-<section  class="section dark-section fade-section"><div class="section-inner"><h2>Project Overview</h2><p>I designed and built a mechanical system for recovering a fixed-wing aircraft. The design centered on a closing mechanism that engages as the aircraft enters the system.</p>
+<section  class="section dark-section"><div class="section-inner"><h2>Project Overview</h2><p>I designed and built a mechanical system for recovering a fixed-wing aircraft. The design centered on a closing mechanism that engages as the aircraft enters the system.</p>
 <p>This was my first professional mechanical system and an opportunity to take responsibility for the complete design, from developing the concept in CAD to assembling the physical system.</p></div></section>
-<section id="design" class="section panel-section fade-section"><div class="section-inner"><h2>SolidWorks Design &amp; Digital Proof of Concept</h2><p>I used SolidWorks to design custom parts and create an assembly of the system. Before building, I used that assembly as a digital proof of concept to evaluate how the mechanism would move and how its components would work together.</p>
+<section id="design" class="section panel-section"><div class="section-inner"><h2>SolidWorks Design &amp; Digital Proof of Concept</h2><p>I used SolidWorks to design custom parts and create an assembly of the system. Before building, I used that assembly as a digital proof of concept to evaluate how the mechanism would move and how its components would work together.</p>
 <p>I checked the mechanism’s range of motion and considered how an incoming aircraft would engage the system. A key design question was how much force would be needed to close the mechanism and whether the proposed motion was mechanically feasible.</p></div></section>
-<section  class="section dark-section fade-section"><div class="section-inner"><h2>From CAD to Physical Assembly</h2><p>After completing the design, I built the system using components sourced from McMaster-Carr. This brought the project from a digital assembly into a physical build and gave me hands-on experience connecting mechanical design decisions with the assembly process.</p></div></section>
-<section id="experience" class="section panel-section fade-section"><div class="section-inner"><h2>Experience Gained</h2><p>This project expanded my experience in mechanical design, CAD assembly modeling, mechanism motion, component sourcing, and hands-on construction. It gave me a complete concept-to-build experience on my first professional mechanical system.</p>
+<section  class="section dark-section"><div class="section-inner"><h2>From CAD to Physical Assembly</h2><p>After completing the design, I built the system using components sourced from McMaster-Carr. This brought the project from a digital assembly into a physical build and gave me hands-on experience connecting mechanical design decisions with the assembly process.</p></div></section>
+<section id="experience" class="section panel-section"><div class="section-inner"><h2>Experience Gained</h2><p>This project expanded my experience in mechanical design, CAD assembly modeling, mechanism motion, component sourcing, and hands-on construction. It gave me a complete concept-to-build experience on my first professional mechanical system.</p>
 <div class="tags"><span>SolidWorks</span><span>Mechanical Design</span><span>Assembly Modeling</span><span>Range of Motion</span><span>Component Sourcing</span><span>System Assembly</span></div>
 <a href="index.html#projects" class="btn secondary">Back to Projects →</a></div></section>
 
 </main>
-<footer><p>© 2026 Riley Merry | Electrical Engineering Portfolio</p></footer>
-<script>
-const sections = document.querySelectorAll('.fade-section');
-if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
-    });
-  }, { threshold: 0.08 });
-  sections.forEach(section => observer.observe(section));
-} else { sections.forEach(section => section.classList.add('visible')); }
-</script>
+<footer><div class="wrap footer-inner"><p>© 2026 Riley Merry</p><a href="index.html#projects">Portfolio projects</a></div></footer>
 </body>
 </html>
