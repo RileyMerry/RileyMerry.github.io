@@ -104,3 +104,32 @@ section[id] { scroll-margin-top: 1rem; }
   .nav-inner { padding-top: .6rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Standalone pages and front-page highlight. */
+.logo-mark { width: 34px; height: 34px; padding: 0; flex: none; }
+nav a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: .34em; text-decoration-color: #64846d; }
+.home-hero .hero-subtitle { max-width: 24ch; }
+.featured-project { display: grid; grid-template-columns: 1fr 1fr; background: var(--white); border: 1px solid var(--line); border-radius: 1rem; overflow: hidden; }
+.featured-media { min-width: 0; background: #e8ede4; display: grid; place-items: center; padding: clamp(.7rem, 2.5vw, 1.5rem); }
+.featured-media img { width: 100%; max-height: 25rem; object-fit: contain; }
+.featured-copy { padding: clamp(1.2rem, 4vw, 3rem); align-self: center; }
+.featured-copy h2 { font-size: clamp(1.75rem, 4vw, 3rem); }
+.featured-copy .tags { margin-bottom: 0; }
+.page-intro { padding-block: clamp(2.5rem, 6vw, 4.5rem); background: #e6ece2; border-bottom: 1px solid var(--line); }
+.page-deck { max-width: 65ch; margin-top: 1rem; color: var(--muted); font-size: clamp(1rem, 2vw, 1.15rem); }
+.record-grid { display: grid; grid-template-columns: minmax(12rem,.65fr) minmax(0,1.35fr); gap: clamp(1rem, 5vw, 5rem); }
+.timeline { list-style: none; margin: 0; padding: 0 0 0 1.45rem; border-left: 1px solid #a6b6aa; }
+.timeline li { position: relative; padding-bottom: 1.85rem; }
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before { content: ""; position: absolute; top: .28rem; left: -1.74rem; width: .55rem; height: .55rem; background: var(--green); border-radius: 50%; }
+.timeline .eyebrow { margin-bottom: .3rem; }
+.timeline p.org { margin-top: .35rem; color: var(--ink); font-weight: 700; }
+.timeline .org + p { margin-top: .55rem; }
+.projects-list .work-grid { margin-top: 0; }
+@media (max-width: 48rem) {
+  .featured-project,.record-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 30rem) {
+  .nav-inner { align-items: flex-start; flex-direction: column; gap: .15rem; padding-top: .65rem; }
+  nav { gap: clamp(.85rem, 4vw, 1.35rem); }
+}
